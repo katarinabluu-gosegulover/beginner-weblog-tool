@@ -43,7 +43,7 @@ weblog 양식
 
 requirements.txt에 requiremnets 작성
 (파이썬 가상환경 적용 필수)
-
+`python3 -m venv .venv
 `pip freeze > requirements.txt`
 
 ## 업로드 방식
@@ -75,19 +75,24 @@ git checkout -b [자기 ID]
 ```
 예: `git checkout -b hong1234`
 
-### 5. 과제 파일 업로드 및 커밋
+### 5. 과제 자료 다운로드
+```bash
+git pull origin main
+```
+
+### 6. 과제 파일 업로드 및 커밋
 ```bash
 git add .
 git commit -m "[커밋 메시지]"
 ```
-### 6. fork한 저장소에 push
+### 7. fork한 저장소에 push
 ```bash
 git push origin [자기 ID]
 ```
 
 예: `git push origin hong1234`
 
-### 7. github 에서 pull request 생성 
+### 8. github 에서 pull request 생성 
 브라우저에서 \[자기 ID\]/beginner-weblog-tool 저장소로 이동
 
 "Compare & pull request" 버튼 클릭
