@@ -1,6 +1,32 @@
 
 # 비기너 커리큘럼 weblog-tool 과제
 
+## welog-tool
+access_log 파일의 로그를 분석하는 파이썬 툴 제작
+
+CLI, GUI 양식 상관 하지 않으나, python으로 제작 필요
+
+weblog 양식
+
+`(ip) (식별자) (인증 사용자명) (시간) (요청 첫번째 행 값) (응답 상태) (바이트 수) (Referer) (User Agent)`
+
+*식별자, 인증 사용자명, Referer은 해당 과제에서 -로 대체됨*
+
+**Extend Web log 양식을 따르며, 아래 링크에서 자세한 내용을 볼 수 있습니다.**
+[https://httpd.apache.org/docs/2.4/ko/logs.html](https://httpd.apache.org/docs/2.4/ko/logs.html)
+
+```[plaintext]
+필요 기능:
+    weblog 양식에서의 각 요소(ip, 시간, 응답 상태 등)의 종류 및 수 집계
+    ??? 공격 여부 파악 및 관련 로그 출력
+
+고급 기능:
+    악의적 요청으로 판단되는 모든 로그 분류 및 출력
+```
+## 업로드 양식
+
+자유
+
 ## 업로드 방식
 ### 1. fork
    
@@ -39,6 +65,7 @@ git commit -m "[커밋 메시지]"
 ```bash
 git push origin [자기 ID]
 ```
+
 예: `git push origin hong1234`
 
 ### 7. github 에서 pull request 생성 
