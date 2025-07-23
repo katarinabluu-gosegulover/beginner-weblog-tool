@@ -17,15 +17,35 @@ weblog 양식
 
 ```[plaintext]
 필요 기능:
-    weblog 양식에서의 각 요소(ip, 시간, 응답 상태 등)의 종류 및 수 집계
-    ??? 공격 여부 파악 및 관련 로그 출력
+    weblog 양식에서의 각 요소(ip, 응답 상태 등)의 종류 및 수 집게, top-k 분류
+    에러 로그 추출(4XX,5XX)
+    웹 공격 종류 파악 및 관련 로그 출력
+
+
+예시: top-2 (IP, status, User-Agent)
+    [IP]
+    123.23.45.3 100
+    94.23.12.11 97
+
+    [status]
+    200: 70001
+    404: 1234
+
+    [User-Agent]
+    Chrome 48842
+    Safari 12312
 
 고급 기능:
     악의적 요청으로 판단되는 모든 로그 분류 및 출력
 ```
 ## 업로드 양식
 
-자유
+파일, 폴더 이름 등 자유
+
+requirements.txt에 requiremnets 작성
+(파이썬 가상환경 적용 필수)
+`python3 -m venv .venv
+`pip freeze > requirements.txt`
 
 ## 업로드 방식
 ### 1. fork
@@ -56,19 +76,24 @@ git checkout -b [자기 ID]
 ```
 예: `git checkout -b hong1234`
 
-### 5. 과제 파일 업로드 및 커밋
+### 5. 과제 자료 다운로드
+```bash
+git pull origin main
+```
+
+### 6. 과제 파일 업로드 및 커밋
 ```bash
 git add .
 git commit -m "[커밋 메시지]"
 ```
-### 6. fork한 저장소에 push
+### 7. fork한 저장소에 push
 ```bash
 git push origin [자기 ID]
 ```
 
 예: `git push origin hong1234`
 
-### 7. github 에서 pull request 생성 
+### 8. github 에서 pull request 생성 
 브라우저에서 \[자기 ID\]/beginner-weblog-tool 저장소로 이동
 
 "Compare & pull request" 버튼 클릭
