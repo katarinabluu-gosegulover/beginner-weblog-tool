@@ -17,15 +17,34 @@ weblog 양식
 
 ```[plaintext]
 필요 기능:
-    weblog 양식에서의 각 요소(ip, 시간, 응답 상태 등)의 종류 및 수 집계
+    weblog 양식에서의 각 요소(ip, 응답 상태 등)의 종류 및 수 집게, top-k 분류
+    에러 로그 추출(4XX,5XX)
     ??? 공격 여부 파악 및 관련 로그 출력
+
+예시: top-2 (IP, status, User-Agent)
+    [IP]
+    123.23.45.3 100
+    94.23.12.11 97
+
+    [status]
+    200: 70001
+    404: 1234
+
+    [User-Agent]
+    Chrome 48842
+    Safari 12312
 
 고급 기능:
     악의적 요청으로 판단되는 모든 로그 분류 및 출력
 ```
 ## 업로드 양식
 
-자유
+파일, 폴더 이름 등 자유
+
+requirements.txt에 requiremnets 작성
+(파이썬 가상환경 적용 필수)
+
+`pip freeze > requirements.txt`
 
 ## 업로드 방식
 ### 1. fork
