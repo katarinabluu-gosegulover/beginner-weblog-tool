@@ -1,7 +1,7 @@
 
 # 비기너 커리큘럼 weblog-tool 과제
 
-## welog-tool
+## weblog-tool
 access_log 파일의 로그를 분석하는 파이썬 툴 제작
 
 CLI, GUI 양식 상관 하지 않으나, python으로 제작 필요
